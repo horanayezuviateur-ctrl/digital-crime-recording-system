@@ -1,0 +1,107 @@
+.crimes-table {
+  margin-top: 20px;
+
+  .MuiDataGrid-root {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+
+    body.dark-mode & {
+      border-color: #333;
+      background: #1e1e1e;
+      color: white;
+
+      .MuiDataGrid-columnHeader {
+        background: #2a2a2a;
+        color: white;
+      }
+
+      .MuiDataGrid-cell {
+        border-color: #333;
+        color: white;
+      }
+
+      .MuiTablePagination-root {
+        color: white;
+      }
+    }
+  }
+
+  .MuiDataGrid-columnHeader {
+    background: #f5f5f5;
+    font-weight: 600;
+  }
+
+  .MuiDataGrid-row {
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: rgba(102, 126, 234, 0.05);
+    }
+  }
+
+  .status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: inline-block;
+
+    &.open {
+      background: #fff3cd;
+      color: #856404;
+    }
+
+    &.in-progress {
+      background: #cfe2ff;
+      color: #084298;
+    }
+
+    &.closed {
+      background: #d1e7dd;
+      color: #0f5132;
+    }
+
+    &.under-review {
+      background: #f8d7da;
+      color: #842029;
+    }
+  }
+
+  .severity-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 1.85rem;
+    font-weight: 500;
+
+    &.high {
+      background: #f8d7da;
+      color: #842029;
+    }
+
+    &.medium {
+      background: #fff3cd;
+      color: #856404;
+    }
+
+    &.low {
+      background: #d1e7dd;
+      color: #0f5132;
+    }
+  }
+}
+
+.table-controls {
+  display: flex;
+  gap: 150px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+
+  .search-field {
+    flex: 1;
+    min-width: 200px;
+  }
+
+  .filter-select {
+    min-width: 150px;
+  }
+}

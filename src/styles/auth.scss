@@ -1,0 +1,168 @@
+.auth-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-card {
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  background: white;
+
+  .MuiCardContent-root {
+    padding: 40px;
+  }
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+
+  h4 {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+.form-group {
+  margin-bottom: 20px;
+
+  label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #333;
+  }
+
+  .MuiTextField-root {
+    width: 100%;
+
+    .MuiOutlinedInput-root {
+      border-radius: 6px;
+
+      &:hover fieldset {
+        border-color: #667eea;
+      }
+
+      &.Mui-focused fieldset {
+        border-color: #667eea;
+      }
+    }
+
+    .MuiOutlinedInput-input {
+      &::placeholder {
+        color: #999;
+      }
+    }
+  }
+}
+
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 25px;
+
+  button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    }
+  }
+
+  .MuiButton-contained {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+
+  .MuiButton-outlined {
+    border-color: #ddd;
+    color: #333;
+
+    &:hover {
+      border-color: #667eea;
+      color: #667eea;
+    }
+  }
+}
+
+.login-type-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+
+  button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+
+    &.MuiButton-contained {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    &.MuiButton-outlined {
+      border: 1px solid #ddd;
+      color: #666;
+
+      &:hover {
+        border-color: #667eea;
+        color: #667eea;
+      }
+    }
+  }
+}
+
+.MuiAlert-root {
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.MuiCheckbox-root {
+  &.Mui-checked {
+    color: #667eea;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    .MuiCardContent-root {
+      padding: 25px;
+    }
+  }
+
+  .auth-header {
+    margin-bottom: 20px;
+
+    h4 {
+      font-size: 1.5rem;
+    }
+
+    p {
+      font-size: 0.85rem;
+    }
+  }
+
+  .form-group {
+    margin-bottom: 15px;
+  }
+}
